@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Ticket Reservation</title>
+
+<style>
+body {
+    background-color: #E3F2FD;
+    font-family: Arial;
+}
+
+table {
+    background-color: #FFFFFF;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 8px;
+}
+
+input, select, textarea {
+    width: 90%;
+}
+
+h2 {
+    color: #0D47A1;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2 align="center">Cricket Match Ticket Reservation Form</h2>
+
+<form action="confirm.html" method="post">
+
+<table border="1" cellpadding="8" cellspacing="5"
+       align="center" width="70%">
+
+<tr>
+    <td align="right">Full Name:</td>
+    <td><input type="text" name="fullname"></td>
+</tr>
+
+<tr>
+    <td align="right">Password:</td>
+    <td><input type="password" name="password"></td>
+</tr>
+
+<tr>
+    <td align="right">Address:</td>
+    <td><textarea rows="4"></textarea></td>
+</tr>
+
+<tr>
+    <td align="right">Ticket Category:</td>
+    <td>
+        <input type="radio" name="cat"> General
+        <input type="radio" name="cat"> VIP
+    </td>
+</tr>
+
+<tr>
+    <td align="right">Extras:</td>
+    <td>
+        <input type="checkbox"> Parking
+        <input type="checkbox"> Food
+        <input type="checkbox"> Merchandise
+    </td>
+</tr>
+
+<tr>
+    <td align="right">No. of Tickets:</td>
+    <td>
+        <select>
+            <option>1</option>
+            <option>2</option>
+            <option>4</option>
+            <option>6</option>
+        </select>
+    </td>
+</tr>
+
+<tr align="center">
+    <td colspan="2">
+        <input type="submit" value="Book Ticket">
+        <input type="reset" value="Reset">
+        <input type="button" value="Help">
+    </td>
+</tr>
+
+</table>
+
+</form>
+
+</body>
+</html>
